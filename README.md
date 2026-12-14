@@ -127,7 +127,6 @@ ParkingSystem/
 - **File I/O**: `Properties` with `FileInputStream` / `FileOutputStream` for `db.properties`.
 
 ---
-
 ## Project Team
 
 - **Supervisor**: Dr. Heena Wadhwa (Dept. of CSE, Chitkara University, Punjab)
