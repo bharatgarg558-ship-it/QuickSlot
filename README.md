@@ -1,12 +1,10 @@
 # Quick Slot — Smart Parking Management System
 
 A console-based **Smart Parking Management System** built in **Core Java** and **MySQL (JDBC)** using the **DAO Design Pattern**. It automates multi-floor slot allocation, calculates duration-based parking fees (including overnight stays), tracks vehicle parking history, and provides a password-protected Admin Panel for monthly revenue reporting.
-
 ---
-
 ## Features
 
-- **Multi-Floor Slot Management**: Tracks `BIKE`, `CAR`, and `TRUCK` slots across multiple floors (default: 2 floors with 4 Bike, 5 Car, and 2 Truck slots per floor).
+- **Multi-Floor Slot Management**: Tracks `BIKE`, `CAR`, and `TRUCK` slots across multiple floors (default: 2 floors with 4 Bike, 5 Car, and 2 Truck slots per floor).    
 - **Category-Based Billing**:
   - **Bike**: Rs 20 first hour, Rs 10 each extra hour
   - **Car**: Rs 40 first hour, Rs 20 each extra hour
